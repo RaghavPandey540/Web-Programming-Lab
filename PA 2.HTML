@@ -1,0 +1,52 @@
+<html>
+<head>
+    <title>Document</title>
+    <style>
+        h1{ background-color: lightskyblue;}
+          body { font-family: Arial, sans-serif; background-color: antiquewhite; padding: 10px; }
+        .grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 20px; }
+        .card { background-color: white; text-align: center;  padding: 16px; border-radius: 8px; box-shadow: 0 4px 6px #ddd; }
+        img { width: 200px; height: 200px; max-width: 100%; object-fit: contain; }
+        h3 { margin: 15px 0 8px;  }
+        p { font-size: 14px; color: #555; margin: 4px 0; }
+        @media (max-width: 1024px) {
+            .grid { grid-template-columns: repeat(2, 1fr); } }
+        @media (max-width: 600px) {
+            .grid { grid-template-columns: 1fr; } }
+        footer{ background-color: palegreen;}
+    </style>
+</head>
+<body>
+    <h1 align="center">Image Gallary Webpage using CSS Grid</h1>
+    <div class="grid"><div class="card">
+            <img src="" alt="Mountains">
+            <h3>Mountains</h3>
+        </div><div class="card">
+            <img src="" alt="Beach">
+            <h3>Beach</h3>
+        </div><div class="card">
+            <img src="" alt="Robot">
+            <h3>Robot</h3>
+        </div><div class="card">
+            <img src="" alt="Laptop">
+            <h3>Laptop</h3>
+        </div><div class="card">
+            <img src="" alt="Car">
+            <h3>Car</h3>
+        </div><div class="card">
+            <img src="" alt="Library">
+            <h3>Library</h3>
+        </div><div class="card">
+            <img src="" alt="Classroom">
+            <h3>Classroom</h3>
+        </div><div class="card">
+            <img src="" alt="Ocean">
+            <h3>Ocean</h3>
+        </div></div>
+        <footer>
+        <p align="center">&copy; 2026 Computer Science Department</p>
+        <h5 align="right">Raghav Kumar Pandey</h5>
+        <h5 align="right">2026B01010299</h5>
+        </footer>
+</body>
+</html>
